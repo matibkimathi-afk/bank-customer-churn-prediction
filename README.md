@@ -152,6 +152,6 @@ Python · pandas · scikit-learn · XGBoost · SHAP · matplotlib · Streamlit �
 ---
 
 **Benson Mati Kimathi** — Data analyst · BSc Applied Statistics with IT
-[GitHub](https://github.com/matibkimathi-afk)
+[GitHub](https://github.com/matibkimathi-afk) · See also: [Kenya mobile money forecast](https://github.com/matibkimathi-afk/kenya-mobile-money-forecast) ([Tableau dashboard](https://public.tableau.com/app/profile/benson.kimathi/viz/KenyaMobileMoney-TrendsandForecast/KenyaMobileMoneyMoreAgentsLessCashCBKdataMar2007-Sep2026forecasttoSep2027))
 
 *Uses a public dataset only. No real or employer customer data was used.*
