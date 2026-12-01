@@ -1,0 +1,169 @@
+{
+  "cv_comparison": [
+    {
+      "Model": "Baseline (always 'stays')",
+      "ROC-AUC": 0.5,
+      "PR-AUC": 0.204,
+      "Recall @0.5": 0.0,
+      "Accuracy": 0.796
+    },
+    {
+      "Model": "Logistic regression",
+      "ROC-AUC": 0.769,
+      "PR-AUC": 0.501,
+      "Recall @0.5": 0.667,
+      "Accuracy": 0.719
+    },
+    {
+      "Model": "Random forest",
+      "ROC-AUC": 0.858,
+      "PR-AUC": 0.674,
+      "Recall @0.5": 0.621,
+      "Accuracy": 0.845
+    },
+    {
+      "Model": "XGBoost",
+      "ROC-AUC": 0.861,
+      "PR-AUC": 0.695,
+      "Recall @0.5": 0.73,
+      "Accuracy": 0.808
+    }
+  ],
+  "tuned_xgboost_cv_pr_auc": 0.701,
+  "best_params": {
+    "clf__colsample_bytree": 0.6326376721600961,
+    "clf__learning_rate": 0.010156537164005127,
+    "clf__max_depth": 5.0,
+    "clf__min_child_weight": 4.0,
+    "clf__n_estimators": 470.0,
+    "clf__reg_lambda": 0.13863785615907956,
+    "clf__scale_pos_weight": 1.9768600001322045,
+    "clf__subsample": 0.9183170677744404
+  },
+  "test_metrics": {
+    "tuned_xgboost": {
+      "threshold": 0.397,
+      "roc_auc": 0.87,
+      "pr_auc": 0.723,
+      "precision": 0.568,
+      "recall": 0.717,
+      "f1": 0.634,
+      "accuracy": 0.832,
+      "tp": 292,
+      "fp": 222,
+      "fn": 115,
+      "tn": 1371
+    },
+    "tuned_xgboost_at_0.5": {
+      "threshold": 0.5,
+      "roc_auc": 0.87,
+      "pr_auc": 0.723,
+      "precision": 0.676,
+      "recall": 0.595,
+      "f1": 0.633,
+      "accuracy": 0.86,
+      "tp": 242,
+      "fp": 116,
+      "fn": 165,
+      "tn": 1477
+    },
+    "logistic_regression_at_0.5": {
+      "threshold": 0.5,
+      "roc_auc": 0.776,
+      "pr_auc": 0.504,
+      "precision": 0.388,
+      "recall": 0.673,
+      "f1": 0.492,
+      "accuracy": 0.718,
+      "tp": 274,
+      "fp": 432,
+      "fn": 133,
+      "tn": 1161
+    },
+    "majority_class_baseline_accuracy": 0.796
+  },
+  "gains": [
+    {
+      "Contact top %": 5,
+      "Customers contacted": 100,
+      "Churners caught": 94,
+      "% of all churners caught": 23.1,
+      "Random calling would catch %": 5,
+      "Lift vs random": 4.62
+    },
+    {
+      "Contact top %": 10,
+      "Customers contacted": 200,
+      "Churners caught": 171,
+      "% of all churners caught": 42.0,
+      "Random calling would catch %": 10,
+      "Lift vs random": 4.2
+    },
+    {
+      "Contact top %": 20,
+      "Customers contacted": 400,
+      "Churners caught": 257,
+      "% of all churners caught": 63.1,
+      "Random calling would catch %": 20,
+      "Lift vs random": 3.16
+    },
+    {
+      "Contact top %": 30,
+      "Customers contacted": 600,
+      "Churners caught": 313,
+      "% of all churners caught": 76.9,
+      "Random calling would catch %": 30,
+      "Lift vs random": 2.56
+    },
+    {
+      "Contact top %": 40,
+      "Customers contacted": 800,
+      "Churners caught": 339,
+      "% of all churners caught": 83.3,
+      "Random calling would catch %": 40,
+      "Lift vs random": 2.08
+    },
+    {
+      "Contact top %": 50,
+      "Customers contacted": 1000,
+      "Churners caught": 364,
+      "% of all churners caught": 89.4,
+      "Random calling would catch %": 50,
+      "Lift vs random": 1.79
+    }
+  ],
+  "top_drivers": {
+    "Number of products": 0.6869999766349792,
+    "Age": 0.6330000162124634,
+    "Active member": 0.33399999141693115,
+    "Gender: Male": 0.19499999284744263,
+    "Country: Germany": 0.17499999701976776,
+    "Age over 45": 0.1589999943971634,
+    "Account balance": 0.10300000011920929,
+    "Balance-to-salary ratio": 0.09200000017881393,
+    "Zero balance": 0.06400000303983688,
+    "Estimated salary": 0.052000001072883606,
+    "Credit score": 0.052000001072883606,
+    "Products per tenure year": 0.04800000041723251
+  },
+  "retention_scenario": {
+    "customers_contacted": 400,
+    "assumptions": {
+      "save_rate": 0.3,
+      "annual_margin_on_balance": 0.02,
+      "cost_per_contact": 10.0
+    },
+    "model": {
+      "churners_reached": 213,
+      "annual_value_retained": 162432,
+      "campaign_cost": 4000,
+      "net_value": 158432
+    },
+    "random": {
+      "churners_reached": 79,
+      "annual_value_retained": 43825,
+      "campaign_cost": 4000,
+      "net_value": 39825
+    }
+  }
+}
