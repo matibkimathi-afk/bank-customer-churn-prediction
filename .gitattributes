@@ -1,0 +1,3 @@
+# Language stats: count the Python code in src/ and app.py, not the notebooks
+# (the notebooks are the written analysis, so GitHub treats them as documentation).
+*.ipynb linguist-documentation
