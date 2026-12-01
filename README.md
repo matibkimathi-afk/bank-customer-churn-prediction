@@ -4,7 +4,7 @@
 
 An end-to-end machine learning project. It predicts which customers will close their accounts, explains why, and turns the predictions into a ranked call list. It also ships as an interactive Streamlit app.
 
-**[▶ Try the live app](#)** <!-- replace # with your Streamlit Cloud URL after deploying -->
+**[▶ Try the live app](https://kimathi-bank-churn.streamlit.app/)**
 
 ![Cumulative gains](reports/figures/cumulative_gains.png)
 
@@ -152,6 +152,6 @@ Python · pandas · scikit-learn · XGBoost · SHAP · matplotlib · Streamlit �
 ---
 
 **Benson Mati Kimathi** — Data analyst · BSc Applied Statistics with IT
-[GitHub](https://github.com/matibkimathi-afk) <!-- add LinkedIn link -->
+[GitHub](https://github.com/matibkimathi-afk)
 
 *Uses a public dataset only. No real or employer customer data was used.*
